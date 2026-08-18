@@ -6,6 +6,25 @@
 
 ---
 
+## 📌 Day 2 Practical: Git Workflow & main.dart Change Challenge
+
+- **Student:** Ashutosh Pankaj Rai
+- **Roll No:** 150096724077
+- **Batch:** ITM
+- **Application Title:** Git & Flutter Lab
+
+### 🧪 Practical Objectives Completed:
+1. **Initial Execution & Baseline Capture:** Started the Flutter project and validated original layout.
+2. **Git Workflow Check & Branch Configuration:** Verified Git status and branch alignment.
+3. **Application Title Update:** Updated `AppBar` title in `lib/main.dart` to `"Git & Flutter Lab"`.
+4. **Git Inspection & Diff:** Analyzed unstaged modifications using `git status` and `git diff`.
+5. **Staged Changes & Comparison:** Staged via `git add lib/main.dart` and compared via `git diff --staged`.
+6. **Title Commit:** Committed changes with message `"Updated application title"`.
+7. **Student Profile UI Integration:** Added centered `Column` widget displaying student Name, Roll No., and Batch.
+8. **Final Commit & Remote Sync:** Committed `"Added student information"` and pushed upstream to GitHub repository.
+
+---
+
 ## 📌 Day 1: Course Orientation & Evaluation Breakdown
 
 Welcome to the **Flutter Development Course** at **ITM Skills**. This repository contains notes, assignments, code samples, and milestone tracking throughout the 45-session journey.
