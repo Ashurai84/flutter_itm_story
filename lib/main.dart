@@ -23,7 +23,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('My First Flutter App'),
+        title: const Text('Git & Flutter Lab'),
         backgroundColor: Colors.blue,
         centerTitle: true,
       ),
